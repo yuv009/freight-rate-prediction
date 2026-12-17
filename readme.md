@@ -6,7 +6,14 @@ Predicts the total price (`posted_rate`) of truckload shipments. The model learn
 
 ## Run it
 
-Use Python 3.12 (the version this was tested with), from this folder:
+The assignment data is not included in this repository. First copy these four files into this folder (not into `data/`), with exactly these names:
+
+- `train-test.csv`
+- `validation.csv`
+- `validation-predictions-template.csv`
+- `december-chart-inputs.csv`
+
+Then, using Python 3.12 (the version this was tested with), run from this folder:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -30,8 +37,6 @@ To see the analysis, open `eda.ipynb` and `modeling.ipynb` in VS Code or Jupyter
 | `validation_predictions.csv` | Final predictions: `load_id,predicted_rate` |
 | `december_predictions.csv` | Predictions for the fixed December route |
 | `score.py` | Scorer provided with the assignment, unchanged |
-
-The input files are `train-test.csv`, `validation.csv`, `validation-predictions-template.csv` and `december-chart-inputs.csv`. They sit in this folder under the names they were downloaded with, not in `data/`.
 
 ## Approach
 
